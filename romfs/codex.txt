@@ -1,0 +1,9 @@
+shiki	Shiki Acies	Protagonist	shiki	An academy-trained practitioner, following the only lead his brother ever sent him: a letter, and a name.
+azar	Azar	Fire practitioner	azar	Generous almost to a fault. Has a way of making a room feel warmer than it actually is — literally, sometimes.
+akari	Akari	Healer	akari	Keeps the group's folder, its schedule, and — when it counts — its people, in one piece.
+yumi	Yumi	Scout	yumi	Trained to be unnoticed rather than hidden. Says the fewest words of anyone, and means the most by them.
+riku	Riku	Researcher	riku	Rarely seen without his notebook. Found the anomaly that started all of this.
+iris	Iris Anima	Fugitive of the Anima bloodline	iris	Three months a fugitive from her own family, and carrying a plan she hasn't fully explained to anyone yet.
+mela	Mela	Iris's cousin	mela	Fifteen, sharp, and freshly out of hiding. Tends to say what everyone else is already thinking.
+velda	Professor Velda	Academy mentor	velda	Shiki's mentor at the Academy, and one of the few people left who actually knew his father.
+naomi	Naomi Acies	Shiki's mother	naomi	Kept two hard truths from her son for years — his father's death, and his brother's fate — until she couldn't anymore.

@@ -1,0 +1,23 @@
+name: Build 3DSX
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    container: devkitpro/devkitarm:latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install 3DS libraries
+        run: |
+          dkp-pacman -Sy --noconfirm --needed 3ds-dev
+      - name: Build
+        run: make -j$(nproc)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kizumichi-3dsx
+          path: |
+            kizumichi.3dsx
+            kizumichi.smdh

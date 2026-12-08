@@ -1,0 +1,72 @@
+title Part 2 - Chapter 2 - Scene 1 - The Gate Warden
+next c2s2
+battle gatewarden_encount
+=
+bg field1
+text The first bridge from Neo-Essurarlands was the shortest crossing on the corridor: twelve kilometers over the western river delta, the stone dark and low-banked, the water visible through the old drainage grilles in the roadway. They had taken the border transit east to the bridge approach and found it empty, which was wrong.
+=
+bg field1
+text Not the bridge. The approach.
+=
+bg field1
+text The car they found wedged against the north rail had been there for some weeks. Not an accident — the angle of contact was wrong for a driver who had simply lost control. Someone had been pushed.
+=
+bg field1
+who Riku
+text "Garrison incident." Riku was already walking the perimeter, reading the Ether residue in the stone, and he did not look up. "Someone tried to cross. There was contact. Someone pushed the car." A beat. "Don't step there, the residue is still active. It's not — I'd just have to recalibrate."
+=
+bg field1
+who Yumi
+text "Something pushed the car," Yumi said softly. She was looking at the section of bridge railing that had been struck. The dent in the iron was wrong. Too large, too centered. She touched the edge of it with one fingertip, the way one touches a bruise. "Whatever did this was strong. I'd like to meet it."
+=
+bg field1
+who Riku
+text "Yes." Riku crouched. "I've been reading the bridge's Ether signature since we stepped on. It's changed since my last dataset — three months ago, the formation rate was anomalous. Now it's different again. There's a second signature layered over the ambient field. More organized. Directive."
+=
+bg field1
+who Shiki
+text "He built one here," Shiki said. Flat. His hand had already settled on Requiem's hilt.
+=
+bg field1
+text "He built one here," Riku confirmed.
+=
+bg field1
+text They found the Gate-Warden at the midpoint.
+=
+bg field1
+sfx gatewarden_roar
+p1 gate_warden
+big 1
+text It rose from the bridge stone — not through it, not emerging from a seam, but simply rising, as though the stone remembered having a different shape and had chosen to return to it. Approximately three meters in height.
+=
+bg field1
+big 1
+text A keystone architecture: the form of an old gatehouse support column, given mass and reach. Its Ether signature was old and saturated, drawing on a century of accumulated crystal-layer below the bridge deck.\n\nIt moved like something that had never needed to hurry.\n\n
+=
+bg field1
+who Yumi
+text "Heavy," Yumi observed, with a small, pleased smile, the kind people wear when something promises to be interesting.
+=
+bg field1
+who Riku
+text "The Ether draw is broad-frequency," Riku said, staff already reading. "It's pulling from the entire crystal-layer beneath us, not just local pooling. The range of the suppression effect—" He stopped. His staff's crystal had gone dim. "Is considerable."
+=
+bg field1
+who Azar
+text Azar flexed his hands. Felt the dampening, the way a flame feels a lid. He pouted at his own fingers like they had let him down. "Aw. So fire's reduced."
+=
+bg field1
+who Riku
+text "Ether-based capacity is suppressed within twenty meters," Riku said. "Approximately. The crystal is still absorbing the ambient residue." He glanced at Azar and away again. "It's not permanent. Don't look like that. It's a measurement, not a verdict."
+=
+bg field1
+who Shiki
+text "What isn't suppressed?" Shiki asked.
+=
+bg field1
+who Yumi
+text "Steel," Yumi said. She already had both daggers out, and she looked, for just a moment, happy.
+=
+bg field1
+who Shiki
+text "Steel," Shiki agreed, and moved. He did not wait to see whether the others followed. He knew they would.

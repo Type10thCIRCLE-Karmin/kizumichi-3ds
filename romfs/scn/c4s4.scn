@@ -1,0 +1,195 @@
+title Part 2 - Chapter 4 - Scene 3 and 4 - Dassa and the Facility
+next c4s5
+=
+bg none
+skipfade 1
+text They went in at nightfall.
+=
+music tension
+seq facility_out_night zoomGlide,skipFade 150
+seq facility_out_night1 slideUp,skipFade,fadeToBlack 0
+text The facility smelled like every institution Shiki had ever entered at the wrong hour: cleaning solution and old paper and the faint metallic undertone of Ether-active equipment left running unattended. The corridors were half-lit, the lights on the overnight setting that kept costs down and kept workers compliant, the kind of light that made everything slightly less real.
+=
+bg facility_out_night1
+text Shiki had noticed, over several weeks of moving through other people's buildings in the dark, that the overnight light of any institutional space had the same quality — as though the building, relieved of its daytime occupants, had exhaled and was only now showing its actual face.
+=
+bg facility_out_night1
+text The actual face of this building was bureaucratic and pressured and had been built by people who had been promised something and delivered something different.
+=
+bg facility_out_night1
+text Iris worked the seals at the maintenance perimeter in reverse order of complexity. The second barrier took ninety seconds, her hands flat against the panel, her attention entirely inside whatever she was reading. The others held the perimeter in silence. Then the second gave way and she moved to the third without pausing. She had been inside this architecture for most of her life. She knew where the keys were.
+=
+seq facility_in zoomThrough 0
+text Yumi moved ahead, finding gaps in the patrol patterns, the windows in the monitoring schedules. She communicated in the shorthand the group had built over four bridges: a tap for proceed, a raised hand for hold, the angle of her head for take the left corridor and move. The group had learned to read her. She had, it seemed, decided they were worth teaching — and took a quiet pleasure in each mistake along the way.
+=
+bg facility_in
+text Shiki kept pace and took stock.
+=
+bg facility_in
+text The facility was the kind of quiet that comes from long-term pressure: every surface over-clean, every piece of equipment correctly positioned. Suppression devices in the third storage area, consistent with Dassa’s briefing.
+=
+bg facility_in
+text 6-Delta components in assembly at various stages. The research documentation in the central archive stacked in labeled boxes. It was organized. Someone had labeled the boxes.
+=
+bg facility_in
+text He looked at the labels and thought about what it meant to come to work in the morning and label them, to do it carefully because that was how you kept your job, to not think about what you were labeling because the alternative was to think about it.
+=
+bg facility_in
+text The people inside were not soldiers. He saw it in their posture when the team moved past open doors: the particular way people sit when they have decided that the correct way to survive something is to focus on the work and not the context of the work. He had read about it in the history of occupied cities. Most people found a way to comply. It was not a simple moral failure. It was the math of what you could afford.
+=
+bg facility_in
+text He thought about Dassa, who had done the math differently.
+=
+bg facility_in
+text Iris moved them through the facility’s architecture without a wrong turn. She had been reading the building’s Ether signature since they entered — the suppression residue told her where the active monitoring was and where it wasn’t. Shiki watched her read a monitoring pulse from twenty meters away and redirect them into a maintenance corridor, smoothly, without changing her pace or explaining it. She just knew where to go.
+=
+bg facility_in
+text Dassa was in the doorway of the central archive when they reached it. "You got most of the main archive. This is the remainder, what I couldn't transmit without triggering the monitoring system." She looked at him. "Don't waste the time."
+=
+bg facility_in
+text "You came back in?" Shiki asked.
+=
+bg facility_in
+text "You weren't fast enough, and you would have missed it." Dassa replied. Shiki held her gaze.
+=
+bg facility_in
+text "Three years." he said.
+=
+bg facility_in
+text She knew what he meant. He could see that she knew. She looked at him for a moment with something opening in her expression — just briefly, just long enough, and then she nodded once and left the way she’d come.
+=
+bg none
+music none
+text Shiki held up two fingers to Iris, and tipped his head toward the east sublevel. She read it instantly in the same way she read everything about the building, and answered with a fractional nod: go. He took Riku with him.
+=
+bg none
+text The room was smaller than he expected. There was a single overhead light that took a few seconds to warm when Riku found the switch.
+=
+music decisions_we_make
+sfx room_enter_tech
+seq 1_4c4s4 zoomGlide,skipFade 150
+text The Converter itself sat in the center on a raised plinth — a lattice of dark alloy arms curved inward like a hand about to close, dormant, dust settled into the joints in a pattern that said no one had opened this door in years.
+=
+bg 1_4c4s4
+text "It appears she wasn't lying about the manifest," Riku said, running a light along the base. "There's no serial plate or even a registry mark. This thing was never supposed to have existed past whatever day they shut the program down." He looked up, and his voice dropped. "It still has standby power. I think someone kept it fed."
+=
+bg 1_4c4s4
+text "That's not walking past it, Shiki. That's maintaining it." Riku said it quietly, like he understood exactly what that meant and didn't want to make Shiki carry it too. He did not look up from his light. It was easier that way.
+=
+bg 1_4c4s4
+text Shiki set his hand on the plinth's edge. The metal was cold, but under his palm he could feel Ether moving through it, slow and patient, the way water moves when it's been contained a long time and has stopped trying to get out.
+=
+bg 1_4c4s4
+text He thought about what was still ahead of them. Zenis had followed them across four bridges as a name, a pattern, and a set of decisions made from somewhere they couldn't see. Patient in a way none of the constructs had prepared him for. Somewhere out there he was still just that: a shape without a face.
+=
+bg 1_4c4s4
+text Shiki thought about his father cleaning this same category of weapon on a Sunday morning, twenty years before any of this.
+=
+bg 1_4c4s4
+text "If it doesn't take," Riku said, "you will lose Requiem. Not upgraded-or-not. Gone." His hand tightened on the notebook. He was not looking at Shiki.
+=
+bg 1_4c4s4
+text "I know."
+=
+bg 1_4c4s4
+text "I'm required to say it before you do something you can't undo. That's my part of the job." A pause. "It isn't that I — it's procedure."
+=
+bg none
+music none
+text "I know, Riku," Shiki said, not unkind. Just certain. "Thank you for saying it anyway."
+=
+bg none
+music rebirth
+sfx sheath
+text He drew Requiem.
+=
+bg requiem
+text It came free of the sheath the way it always did, a weight he'd stopped consciously registering somewhere around year two, the balance so familiar it barely counted as a thing he was holding rather than a thing that was simply part of his arm. He looked at it once and set it into the cradle.
+=
+bg requiem
+text There was only one way it fit. He tried to set it down differently, angled, off-center, anything, and the lattice arms wouldn't accept it any other way, the metal guiding his hand back to the single alignment it had been built for, patient and absolute. That told him more about Dassa's design sense than anything she had said aloud in three years of not-quite-explaining herself. She had not built a machine that could take any blade. She had built one that had been waiting for this one.
+=
+bg requiem
+sfx insert_tech
+text The arms closed.
+=
+bg phase1
+text They did it slowly, the dark alloy folding inward like fingers closing around something they had been asked to hold carefully. Shiki felt the pull start low in his chest the instant the first arm made contact, the same tether he felt every time he drew on Requiem's core, except this time it wasn't asking. It was taking, evenly and without apology.
+=
+bg phase1
+text The overhead light dimmed steadily, the room itself had been plumbed into whatever circuit the Converter was drawing from and was paying its share of the cost. Riku's light along the base of the plinth sharpened by contrast, a hard white line against a room going the color of dusk. Shiki heard him shift his weight once, and then go still. Neither of them spoke. There didn't seem to be a version of speaking that fit what was happening in front of them.
+=
+bg phase2
+text The blade began to change. The mirror-bright edge he had sharpened a thousand times going dull and flat, like breath fogging glass and never clearing. Then the margins became translucent, the dulled steel thinning at its outline until he could see the cradle's dark lattice faintly through where the blade's edge used to be solid.
+=
+bg phase2
+text Then it began to reform in increments too small to watch directly. He found that if he tried to track the change itself, his eyes slid off it; he could only register the after, never the during. It was happening in the gaps of his own attention, as if the process required a blindness on his part to complete.
+=
+bg phase2
+sfx hum_tech
+text The hum was the first thing to go.
+=
+bg phase2
+text He hadn't known it was a sound he relied on until its absence became the loudest thing in the room. The faint, constant, bone-deep resonance against his hip that had been there so long he'd stopped consciously hearing it.
+=
+bg phase2
+text It simply wasn't there anymore, because the sheath was empty and Requiem was on the cradle being unmade. Shiki had the sudden, vertiginous thought that this was what his father must have felt in whatever moment had first put this blade in his hands, standing in front of a silence and choosing to trust it.
+=
+bg phase3
+sfx woosh_tech
+text Then the machine reached for the rest of him.
+=
+bg phase3
+text He felt it as an extension of the same tether, it simply widened the draw it had already opened, and Shiki felt his own core answer before he had decided to let it. He had expected the machine to want Requiem's core. He had not fully understood, until the pull deepened and did not stop at the blade, that it would want to measure what was standing next to it as well, that a wielder bond, once found, would not be handed over from a safe distance.
+=
+bg phase4
+text He held still, letting it take what it was asking for.
+=
+seq - ghostZoom 300
+seq arcblade skipFade,fadeToWhite 900
+text And then, not a flash, still, but something closer to an exhale. The core he had given over found the new frame forming in the cradle, and matched it. Shiki felt the recognition arrive from both directions at once.
+=
+bg phase4
+text Something in his chest that had been braced without his noticing let go. The light in the room did not brighten so much as settle.
+=
+seq awaken wipeDown 0
+text The lattice arms opened. Shiki's eyes followed a half-second behind, some part of him reluctant to look, the same reluctance you feel checking on a wound before you know how bad it is.
+=
+seq truerequiem fadeToWhite 900
+text The weapon on the cradle was Requiem. Neither of them moved to touch it yet.
+=
+bg phase4
+music none
+text Riku's light found the readout on his second notebook and stayed there a long moment before he spoke. "An Ether signature just inverted its whole baseline. I don't..." He stopped, recalibrated. "Dassa's classification would call this an Arcblade. Specifically, a Full Heavy Core, straight past the two stages in between. It shouldn't be able to do that without a wielder bond already established at depth, and you don't get that from a name-plate weapon. You get it from..." He looked at Shiki. "How long has your family owned this blade?"
+=
+seq shiki_closedeyes - 0
+seq shiki_openeyes wipeDown 0
+text "Longer than me."
+=
+bg phase4
+text "That's the answer, then." Riku closed the notebook. "It read you as much as the core." His voice wasn't quite steady, and he busied himself with the clasp.
+=
+text Shiki lifted it. Lighter than it should have been, and heavier in some other way he didn't have a word for yet. "Don't tell the others what to call it," he said. "Not yet."
+=
+text "What do I tell them?"
+=
+text "Tell them it's Requiem." He sheathed it. His thumb stayed against the hilt a moment. "That's a part that didn't get a change."
+=
+bg none
+sfx run
+text They made their way back toward the central archive.
+=
+bg facility_in
+music decisions_we_make
+text Azar was already in the third storage area. He worked with the focused patience of someone who had learned to ask the right questions: what is the fuel, what is the structure, where does the heat need to go. He moved through the fabrication equipment first, then the assembled components, then the distribution manifests. He was thorough about the 6-Delta devices, and was careful about the building.
+=
+bg facility_in
+text The alarm came from the outermost suppression barrier, which Iris had left intact, the layer designed to move people out when the inner architecture failed.
+=
+bg facility_in
+sfx run_army
+text Forty-three staff members came through the courtyard exits and stood in the cold watching the smoke. Some of them looked at the building, most looked at each other, or at nothing in particular.
+=
+bg facility_in
+music none
+text Shiki watched them from the eastern alley mouth. He thought: Dassa did this for them too, for the forty-three people who got to stop.

@@ -1,0 +1,7 @@
+c1	Part 1 - Chapter 1 - Scene 1 - Shiki
+int1	INTERLUDE: RIKU — THE ANOMALY
+c2s1	Part 2 - Chapter 2 - Scene 1 - The Gate Warden
+int2	INTERLUDE: AZAR — BEFORE THE GROUP
+c3	Part 2 - Chapter 3 - Scene 1 - The Chain-Keeper
+int3	INTERLUDE: YUMI — THE FIRST LESSON
+c4	Part 2 - Chapter 4 - Scene 1 - The Iron Custodian

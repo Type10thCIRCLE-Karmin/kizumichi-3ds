@@ -1,0 +1,186 @@
+title Part Two - Chapter 3 - Scene 7 - Warming the Cold and An Evening in Rervite
+next int3
+=
+bg shelter
+loc Civilian Shelter — Rervite
+text The civilian shelter two streets east had a broken heating system. Azar found out from a child in the entrance hall whose breath was visible even indoors.
+=
+bg shelter
+text He spoke to the building manager and then went down to the utility core without announcing it to the group.
+=
+bg shelter
+text The work was different from combat. There was no target, no purpose beyond the warmth itself, no feedback except the gradual change in the quality of air in the rooms above him. He sat in the utility core with his hands on the heating coils and kept the temperature steady and thought about what Maren had asked him, years ago: what are you telling it.
+=
+bg shelter
+text He was telling it: stay. Stay here, in this range, at this level. No more and no less.
+=
+bg shelter
+text It listened. It always listened, when he was specific.
+=
+bg shelter
+text He ran the heat for two days — three to four hours each day, converting his output into controlled thermal energy at a precise enough level to warm forty people without risk. Between sessions he stayed in the common rooms. He played cards.
+=
+bg shelter
+text A girl of perhaps eight named Yessa beat him at three consecutive card games. He suspected she was cheating. He said nothing about it.
+=
+bg shelter
+who Yessa
+text After the third game she looked at him with the directness of a child who doesn't soften things unnecessarily and said: "You're warm."
+=
+bg shelter
+who Azar
+text "I run hot," he said, grinning.
+=
+bg shelter
+who Yessa
+text "No. I mean you make the room warm. When you're in it. Not just your body."
+=
+bg shelter
+who Yessa
+text He looked at her. "That's a good thing," she said. She meant it as information, not flattery.
+=
+bg shelter
+text He thought about this for the rest of the day. He thought about it on the walk back to the boarding house. He thought about it while he climbed the stairs.
+=
+bg inn2
+loc Boarding House — Rervite
+text He told Akari about Yessa in the tone he used when something had surprised him pleasantly and he wasn't quite sure what to do with it.
+=
+bg inn2
+who Azar
+text "She said I make the room warm," he said, a little bewildered, a little shy. "Not 'he runs hot.' The room."
+=
+bg inn2
+text Akari looked up from her notes. "Yes," she said, as though this were obvious. "You do. It's one of your few redeeming features."
+=
+bg inn2
+who Azar
+text Azar stood there for a moment, then beamed, as though she had handed him something warm. "You could have told me that years ago!"
+=
+bg inn2
+who Akari
+text "You wouldn't have believed me," she said. "You needed someone else to observe it." She went back to her notes, but her voice softened by a degree. "Yessa sounds perceptive."
+=
+bg inn2
+who Azar
+text "She cheats at cards!" he said, with undisguised admiration.
+=
+bg inn2
+who Akari
+text "Good," Akari said. "She'll need that."
+=
+bg inn2
+loc Boarding House — Rervite
+text Corvin had made something with mountain vegetables and a sauce that no one could identify but that was unambiguously good, and the evening had the distinct quality of people who have done hard things and are being, for a moment, simply fed.
+=
+bg inn2
+text Azar was explaining the shelter's heating system failure to Mela, who had the focused attention of someone who asked technical questions the way other people asked personal ones.
+=
+bg inn2
+who Mela
+text "So the coil cracks," she said, "and the whole system fails?"
+=
+bg inn2
+who Azar
+text "Whole system. You'd think they'd build redundancy in, but—" He looked at the ceiling. "Designed for minimum cost. Minimum service life."
+=
+bg inn2
+who Mela
+text "My father's engineers do that deliberately," Mela said.
+=
+bg inn2
+text The table went slightly quiet. She looked at her food. "Sorry. I'm used to it being a normal thing to say."
+=
+bg inn2
+who Akari
+text "It is a normal thing," Akari said. "Here, too. We're just still adjusting to hearing it said plainly."
+=
+bg inn2
+who Mela
+text Mela looked at her. The assessment in it was thorough. "You're nicer than I expected Kade's group to be," she said.
+=
+bg inn2
+text Riku looked up from his notebook with the alert attention of someone who has just registered a data point. Azar set down his fork and turned with a slow deliberateness that suggested he was choosing his words carefully. Akari pressed her lips together in a way that was not a smile but was close to one. She was clearly already composing a very long list of jokes.
+=
+bg inn2
+who Shiki
+text "What," Shiki said. Flat, with the faintest note of dread.
+=
+bg inn2
+who Mela
+text "Kade," Mela said again, to be helpful. "That's what Ris calls you."
+=
+bg inn2
+who Iris
+text Iris was looking at the table with the focused neutrality of someone who has decided the table is exceptionally interesting. "I call you that," she said, without looking up, "because Shiki is four syllables."
+=
+bg inn2
+who Riku
+text "It's two syllables," Riku said quietly, into his notebook, with the tiny smugness of someone who has been right in public.
+=
+bg inn2
+who Iris
+text "Two too many when I'm in the middle of assessing a suppression field." Stiffly.
+=
+bg inn2
+who Azar
+text "You use it when you're not in the middle of—" Azar started, delighted.
+=
+bg inn2
+who Iris
+text "Do you want the bread or not," she said, and held out the bread with the energy of someone ending a topic by force of personality alone. Her ears were visibly pink.
+=
+bg inn2
+text Shiki took the bread. The corner of his mouth did a thing that was not quite a smile. "Thank you, Ris," he said eventually, and watched her stare harder at the table.
+=
+bg inn2
+text Riku wrote something very small in his notebook, shielding the page with his forearm as though it were a state secret.
+=
+bg inn2
+who Yumi
+text "What are you writing," Yumi asked, in a soft, interested voice, the kind used on something one intends to enjoy.
+=
+bg inn2
+who Riku
+text "Notes," he said, a little too fast.
+=
+bg inn2
+who Yumi
+text "About what?" Yumi asked, in the same soft voice, and leaned a fraction closer to see.
+=
+bg inn2
+who Riku
+text "Patterns," he said, and went back to writing, his pencil moving a fraction harder than before.
+=
+bg inn2
+text Mela watched this exchange with the expression of someone watching a card game where she has not yet worked out the rules but is confident she will within the next hand. She looked at Iris. Then at Shiki. Then back at her food.
+=
+bg inn2
+who Mela
+text "How long have you all been doing this?" she asked.
+=
+bg inn2
+who Azar
+text "The trip? About—" Azar counted. "Eight days."
+=
+bg inn2
+who Mela
+text "No," Mela said. "This." She gestured, vaguely, at the whole table.
+=
+bg inn2
+text Silence.
+=
+bg inn2
+who Yumi
+text "About eight days," Yumi said, with a gentle smile and no change in anything else.
+=
+bg inn2
+text Mela looked at her. Then she nodded, slowly, the way she nodded when she'd confirmed a hypothesis. "Okay," she said. "Good to know."
+=
+bg inn2
+who Azar
+text "What's good to know?" Azar asked, curious and entirely guileless.
+=
+bg inn2
+who Mela
+text Mela took a piece of bread. "Nothing," she said pleasantly. "The sauce is excellent."

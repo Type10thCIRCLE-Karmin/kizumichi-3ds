@@ -1,0 +1,124 @@
+title Part 2 - Chapter 3 - Scene 4 - Rervite, The Archive and the Garrison Raid
+next c3s5
+battle agr_encount
+=
+bg city
+text Rervite announced itself from two hours out as an administrative city. The buildings near the city's edge were identical: the same three-storey construction, the same grey facing stone, the same narrow windows at the same height. No trees in the outer districts. The roads were wide enough for two vehicles to pass without slowing, which was useful and felt like a statement. The streets had been planned rather than grown, and it showed.
+=
+bg inn2
+text Their boarding house was run by Corvin, who accepted cash with no questions, gave them three rooms, and said: "Dinner at seven." That was the entirety of his welcoming remarks.
+=
+bg inn2
+text Shiki liked Corvin immediately for this.
+=
+bg inn2
+who Azar
+text "He gives off a very particular energy," Azar said cheerfully, watching Corvin return to the kitchen. "I love him."
+=
+bg inn2
+who Akari
+text "Efficient," Akari said, approvingly. "Unlike some of us."
+=
+bg inn2
+who Azar
+text "I was going to say 'doesn't want to talk to us,' but sure, efficient!"
+=
+bg inn2
+who Akari
+text "Those are the same thing in Rervite," Riku said, without looking up from his map. He seemed faintly pleased to have been asked.
+=
+bg city
+text The morning after arrival, they moved in pairs. Akari and Riku to the records annex. Yumi alone through the garrison district. Azar and Shiki through the commercial streets. Iris went with Shiki and Azar, her hood up.
+=
+bg city
+who Iris
+text "The Ether pattern here is heavy," she said, on the first street. "More than Kyoshin. Suppression infrastructure embedded in the street-level Ether network. Calibrated for bloodline-level Ether signatures."
+=
+bg city
+who Shiki
+text "For you," Shiki said. His jaw had gone tight.
+=
+bg city
+who Iris
+text "For the Anima bloodline. Which includes me. I have about eight hours in the city before the cumulative passive scans make me detectable."
+=
+bg city
+who Shiki
+text "Eight hours per day," Shiki said. "Or we disrupt the network itself."
+=
+bg city
+who Iris
+text "Riku built a tuning kit." Something that was almost precisely amusement crossed her face. "He anticipated needing it." Then, a shade drier: "He is very thorough."
+=
+bg city
+who Shiki
+text "Yes," Shiki said. "He is."
+=
+bg city
+who Azar
+text Azar looked between them. "He anticipated it before we got here! While we were still on the road! He built the kit in camp on the second night. Does that concern anyone else or is it just me?"
+=
+bg city
+who Shiki
+text "It's not concerning," Shiki said. "It's Riku." He said it with the quiet fondness of a man who would never have used the word fondness.
+=
+bg city
+who Azar
+text "Those are different things?"
+=
+bg city
+who Akari
+text "Slightly," Akari said, coming up behind them with a smirk. "Riku's things work. That's the difference. Yours, Azar, mostly explode."
+=
+bg city
+who Azar
+text Azar considered this. "Fair! And rude, but fair. Still a lot of notebooks, though."
+=
+bg archive2
+text The records annex held the file on Directive 7-A. Akari and Riku found the full text, and in its technical annex, a footnote: Border engineering assessment: consulting practitioner identified systematic discrepancy in load documentation. Resolved per standard operational protocol.
+=
+bg archive2
+music none
+text Shiki read the word resolved and the floor dropped inside him.
+=
+bg archive2
+text His name was Evan Acies. He was trying to protect people. You called him a problem and you resolved him.
+=
+bg archive2
+text He stood with that word for a moment. Resolved. Not disciplined, not reprimanded, not discharged. Resolved, the way you resolve a discrepancy in an accounting ledger.
+=
+bg archive2
+text He had been building a picture of his father for nineteen years: from his mother's stories, from the service file, from Velda, from Aldric. The picture was of a man who had been careful and consistent and brave. He had not previously understood that someone had looked at that man and written: resolved. That the word existed. That it had been filed.
+=
+bg archive2
+text He stared at the footnote. He was aware of Akari somewhere to his left still working through pages, aware of Riku's pen still moving, aware that the garrison raid could come at any moment and they needed to move. He knew this.
+=
+bg archive2
+text He could not make himself move. Not for another ten seconds. Maybe fifteen. He stood in the administrative records room of Rervite with the full weight of that single word pressing down on everything it touched —
+=
+bg archive2
+text his mother in the kitchen with the good knife, Velda saying he was the most consistent practitioner in the Third Cohort, Aldric saying he thought about the exit as much as the engagement — all of it, the whole assembled picture of Evan Acies, and underneath it, someone had written resolved.
+=
+bg archive2
+text He had to look away from the page. He looked at the ceiling. Then he looked back. He could not make the word mean anything else. He could not file this one away. It sat in his chest like something with weight and edges and he was simply going to have to carry it.
+=
+bg archive2
+music sovereign_of_assurinlands
+who Shiki
+text "Copy everything," he said. His voice came out level. He was surprised. He was also distantly grateful that no one looked at him.
+=
+bg archive2
+text Akari was already copying. She did not look at him. She did not make a joke, either, which was how he knew she understood.
+=
+bg archive2
+sfx encount_start
+text The garrison raid came in the afternoon, while they were working through the civil engineering records. Not the street-level suppression scan — a direct response. Someone had flagged the annex inquiry pattern.
+=
+bg archive2
+text Eight soldiers and one Anima Army officer, a practitioner in the grey coat with the bloodline insignia at the collar. He came through the annex's main door with the measured authority of someone who expected compliance. He did not get compliance.
+=
+bg archive2
+text Yumi had been in the room for twenty minutes before the soldiers arrived, still and unnoticed in the way she had been trained to be still and unnoticed. The officer made it three steps inside before his weapon arm stopped working — not pain, just the specific interruption of a nerve cluster, Yumi's dagger handle applied with exact anatomical knowledge. He sat down with dignity. Two of his soldiers found themselves seated as well, in positions they hadn't chosen. Yumi crouched beside the officer and told him, kindly, that it would wear off in an hour. She sounded almost sorry. She did not look it.
+=
+bg archive2
+text Azar had been at the window, humming off-key. The soldiers coming through the rear entrance met a wall of directed thermal pressure — not fire, just heat, the specific intensity that made forward movement cost more than anyone wanted to pay. They stopped. "Please don't," Azar called, pleasantly. "I'd hate to."
