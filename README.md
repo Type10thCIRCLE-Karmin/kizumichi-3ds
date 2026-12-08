@@ -55,3 +55,4 @@ headers, and the converters and script parser were tested on the host, but it ha
 The most likely things to need a tweak on first run: texture orientation/colours in `img_load` (gfx.c),
 and audio decoding speed on Old 3DS.
 # kizumichi-3ds
+# kizumichi-3ds
